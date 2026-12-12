@@ -1,0 +1,9 @@
+model_list:
+  - model_name: gpt-6.3-astra
+    litellm_params:
+      model: openai/responses/gpt-6.3-astra
+      api_base: https://api.beatapi.io/v1
+      api_key: os.environ/BEATAPI_API_KEY
+      drop_params: true
+general_settings:
+  master_key: os.environ/ASTRA_LOCAL_PROXY_KEY

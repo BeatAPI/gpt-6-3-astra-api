@@ -1,0 +1,4 @@
+Settings → Models → OpenAI API Key: enter your BeatAPI key privately.
+Override OpenAI Base URL: https://api.beatapi.io/v1
+Add/select model: gpt-6.3-astra
+Requires a Cursor build exposing custom base URLs and custom models. Test a plain chat first.

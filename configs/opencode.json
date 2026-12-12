@@ -1,0 +1,20 @@
+{
+  "model": "beatapi/gpt-6.3-astra",
+  "providers": {
+    "beatapi": {
+      "name": "BeatAPI",
+      "env": [
+        "BEATAPI_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible/responses",
+      "settings": {
+        "baseURL": "https://api.beatapi.io/v1"
+      },
+      "models": {
+        "gpt-6.3-astra": {
+          "name": "GPT-6.3 Astra"
+        }
+      }
+    }
+  }
+}

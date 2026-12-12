@@ -1,0 +1,8 @@
+model_provider = "beatapi"
+model = "gpt-6.3-astra"
+
+[model_providers.beatapi]
+name = "BeatAPI"
+base_url = "https://api.beatapi.io/v1"
+env_key = "BEATAPI_API_KEY"
+wire_api = "responses"

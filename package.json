@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "BeatAPI",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.8.3"
+  },
+  "name": "gpt-6-3-astra-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "openai": "^6.0.0"
+  },
+  "description": "Run a tool call, resume a timed shot brief, or render and review a Blender scene through BeatAPI.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/gpt-6-3-astra-api.git"
+  },
+  "homepage": "https://beatapi.io/gpt-6-3-astra-api"
+}
