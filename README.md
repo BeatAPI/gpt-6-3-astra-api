@@ -1,8 +1,8 @@
-<a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api"><img src="./assets/readme-hero.webp" width="100%" alt="GPT-6.3 Astra developer tools on BeatAPI"></a>
+<a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api"><img src="./assets/readme-hero.webp" width="100%" alt="GPT-6.3 Astra developer tools on BeatAPI"></a>
 
-<p align="center"><a href="https://youtu.be/VirHRkHwaPc"><strong>▶ Watch 60s Launch Demo (EN)</strong></a> · <a href="https://youtu.be/aYf80AfVKVg">日本語</a> · <a href="https://youtu.be/iZKAASBNQUE">한국어</a> · <a href="https://youtu.be/C0U1_O926nM">Русский</a> · <a href="https://youtu.be/M5Qcw3aaJrs">Shorts</a> · <a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api">Live BeatAPI Pricing (75% Off) →</a></p>
+<p align="center"><a href="https://youtu.be/VirHRkHwaPc"><strong>▶ Watch 60s Launch Demo (EN)</strong></a> · <a href="https://youtu.be/aYf80AfVKVg">日本語</a> · <a href="https://youtu.be/iZKAASBNQUE">한국어</a> · <a href="https://youtu.be/C0U1_O926nM">Русский</a> · <a href="https://youtu.be/M5Qcw3aaJrs">Shorts</a> · <a href="https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api">Live BeatAPI Pricing (75% Off) →</a></p>
 
-[Astra prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [3D prompt library](https://github.com/BeatAPI/awesome-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [API starter](https://github.com/BeatAPI/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [MCP server](https://github.com/BeatAPI/gpt-6-3-astra-mcp?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [n8n workflows](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api)
+[Astra prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [3D prompt library](https://github.com/BeatAPI/awesome-3d-prompts?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [API starter](https://github.com/BeatAPI/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [MCP server](https://github.com/BeatAPI/gpt-6-3-astra-mcp?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [n8n workflows](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api)
 
 # GPT-6.3 Astra API starter kit
 
@@ -10,7 +10,7 @@ Run a tool call, resume a timed shot brief, or render and review a Blender scene
 
 ## Quick start
 
-Create a [BeatAPI key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) and export it as `BEATAPI_API_KEY`. From the repository root, use Python 3.10+ on macOS or Linux.
+Create a [BeatAPI key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) and export it as `BEATAPI_API_KEY`. From the repository root, use Python 3.10+ on macOS or Linux.
 
 ```sh
 python3 -m venv .venv
@@ -93,4 +93,4 @@ USD per million tokens, checked December 12, 2026. Each BeatAPI rate is one quar
 
 The published model limits are 1,050,000 context tokens and 128,000 maximum output tokens. Persistent Mode here is a client-run clock with checkpoints. The host must stay available or resume from its saved state.
 
-[Model overview](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [API keys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-api)
+[Model overview](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [API keys](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api) · [Documentation](https://beatapi.io/docs?utm_source=github&utm_medium=referral&utm_campaign=gpt-6-3-astra-api)
