@@ -10,3 +10,6 @@ __pycache__/
 *.tgz
 checkpoint.json*
 shot-run/
+
+build/
+*.egg-info/
