@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-gpt-6-3-astra"
+version = "0.1.0"
+description = "GPT 6.3 Astra API Python client via BeatAPI for text and Responses API calls."
+readme = "PYPI_README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "BeatAPI", email = "eric@beatapi.io" }]
+keywords = [
+    "beatapi",
+    "gpt-6-3-astra",
+    "gpt-6-3-astra-api",
+    "gpt-responses-api",
+    "llm-api",
+    "text-generation",
+    "ai-api",
+    "python-client",
+    "api-wrapper",
+]
+
+[project.urls]
+Homepage = "https://beatapi.io/gpt-6-3-astra-api"
+Pricing = "https://beatapi.io/pricing"
+Documentation = "https://beatapi.io/docs/api-reference/text-api/gpt-responses"
+Repository = "https://github.com/BeatAPI/gpt-6-3-astra-api"
+Issues = "https://github.com/BeatAPI/gpt-6-3-astra-api/issues"
+
+[project.scripts]
+beatapi-gpt-6-3-astra = "beatapi_gpt_6_3_astra:main"
+
+[tool.setuptools]
+py-modules = ["beatapi_gpt_6_3_astra"]
